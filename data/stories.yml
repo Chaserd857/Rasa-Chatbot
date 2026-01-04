@@ -1,0 +1,116 @@
+version: "3.1"
+
+stories:
+
+- story: happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - action: utter_select_country
+
+# Conversation flow when country - India
+- story: india country
+  steps:
+  - intent: india_country
+  - action: utter_india
+  - action: utter_solutions
+  - intent: solutions
+  - action: utter_name
+
+# Conversation flow when country - Australia
+- story: australia country
+  steps:
+  - intent: australia_country
+  - action: utter_australia
+  - action: utter_solutions
+  - intent: solutions
+  - action: utter_name
+#  - action: utter_ending
+
+# Conversation flow when country - Singapore
+- story: singapore country
+  steps:
+  - intent: singapore_country
+  - action: utter_singapore
+  - action: utter_solutions
+  - intent: solutions
+  - action: utter_name
+#  - action: utter_ending
+
+# Conversation flow when country - USA
+- story: USA country
+  steps:
+  - intent: United_States_country
+  - action: utter_usa
+  - action: utter_solutions
+  - intent: solutions
+  - action: utter_name
+#  - action: utter_ending
+
+# Conversation flow when country - UAE
+- story: UAE country
+  steps:
+  - intent: United_Arab_Emirates_country
+  - action: utter_uae
+  - action: utter_solutions
+  - intent: solutions
+  - action: utter_name
+#  - action: utter_ending
+
+# Conversation flow when country - UK
+- story: UK country
+  steps:
+  - intent: United_Kingdom_country
+  - action: utter_uk
+  - action: utter_solutions
+  - intent: solutions
+  - action: utter_name
+
+
+# Conversation flow when country - HK
+- story: HK country
+  steps:
+  - intent: Hong_Kong_country
+  - action: utter_hk
+  - action: utter_solutions
+  - intent: solutions
+  - action: utter_name
+
+
+- story: path for other services
+  steps:
+  - intent: anyother
+  - action: utter_name
+#  - action: utter_solutions
+#  - intent: solutions
+#  - action: utter_name
+
+- story: path get details
+  steps:
+  - intent: user_name
+  - slot_was_set:
+      - name: Rudra
+  - action: utter_email
+
+- story: path get details part 2
+  steps:
+  - intent: user_email
+  - slot_was_set:
+      - email: rudrasaraswat001@gmail.com
+  - action: utter_contact
+
+- story: path get details part 3
+  steps:
+  - intent: user_contact
+  - slot_was_set:
+      - contact: 8788723923
+  - action: utter_queries
+
+- story: path get details part 4
+  steps:
+  - intent: user_queries
+  - slot_was_set:
+      - query: Type a message and press enter
+#  - action: action_store_params_in_csv
+  - action: utter_ending
+

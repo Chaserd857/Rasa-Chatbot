@@ -1,0 +1,124 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+
+- intent: india_country
+  examples: |
+    - 1: India
+    - INDIA
+    - India
+    - india
+
+- intent: singapore_country
+  examples: |
+    - 4: Singapore
+    - SINGAPORE
+    - singapore
+    - Singapore
+
+- intent: australia_country
+  examples: |
+    - 2: Australia
+    - AUSTRALIA
+    - australia
+    - Australia
+
+- intent: United_States_country
+  examples: |
+    - 7: United States
+    - United States
+    - United States
+    - US
+    - us
+    - UNITED STATES OF AMERICA
+    - united states Of america
+    - America
+    - AMERICA
+    - america
+
+- intent: United_Kingdom_country
+  examples: |
+    - 6: United Kingdom
+    - United Kingdom
+    - united kingdom
+    - UK
+    - uk
+
+- intent: United_Arab_Emirates_country
+  examples: |
+    - 5: United Arab Emirates
+    - United Arab Emirates
+    - united arab emirates
+    - UAE
+    - uae
+
+- intent: Hong_Kong_country
+  examples: |
+    - 3: Hong Kong
+    - HONG KONG
+    - Hong Kong
+    - HK
+    - hk
+
+- intent: solutions
+  examples: |
+    - IT Infrastructure Solution
+    - Software Development & Consulting
+    - Data Center solution
+    - Application Services
+    - Cyber Security Solutions
+    - Cloud Services
+
+- intent: user_name
+  examples: |
+     - my name is [Rudra](name)
+     - [Rudra Saraswat](name)
+     - Lucifer
+     - [User](name)
+     - [user](name)
+     - [gagan](name)
+     - [akash](name)
+     - [demo](name)
+
+- intent: anyother
+  examples: |
+    - Any Other
+- intent: user_email
+  examples: |
+     - [rudrasaraswat001@gmail.com](email)
+     - [abc@gmail.com](email)
+     - [abc@yourdomain](email)
+     - [@gmail.com](email)
+     - [@yahoo.in](email)
+     - [xyz@gmail.com](email)
+
+- intent: user_contact
+  examples: |
+     - [6396222891](contact)
+
+- intent: user_queries
+  examples: |
+     - no queries till now, i am just checking the conversation flow of the bot[topic](query).
+     - Google, Amazon,Microsoft[topic](query).
+     - Type a message and press enter[topic](query)!
+     - Task was destroyed but it is pending![topic](query)
+     - Bot loaded. Type a message and press enter (use '/stop' to exit)[topic](query):
+     - The UnexpecTED Intent Policy is currently[topic](query).
+     - I have a long query about [topic](query)
+     - Can you help me with a detailed question about [subject](query)?
+     - I need assistance with a complex issue regarding [topic](query).
